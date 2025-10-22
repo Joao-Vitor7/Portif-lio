@@ -1,0 +1,77 @@
+:root {
+    --cor-fundo: black;
+    --cor-texto: white;
+    --cor-destaque: black;
+}
+
+h1 {
+    color: rgb(253, 250, 250);
+    text-align: justify;
+    font-size: 60px;
+    font-family: fantasy;
+}
+
+strong {
+    color: purple;
+}
+
+h2 {
+    color: white;
+    font-size: 28px;
+    font-family: cursive;
+}
+
+body {
+    background-color: var(--cor-fundo); 
+    display: flex;
+    gap: 10%;
+    margin: 0px;
+}
+
+p {
+    color: var(--cor-texto);
+    font-size: 25px;
+    font-family: cursive;
+}
+
+.berserk {
+    align-items: flex-end;
+    display: flex;
+}
+
+img {
+    border-style: ridge;
+    border-width: 3px;
+    border-color: purple;
+    border-radius: 40px;
+}
+
+.parte1 {
+    color: white;
+}
+
+.sem-borda {
+    border: none;
+}
+
+.cabeçalho {
+    background-color: var(--cor-destaque);
+    border-radius: 100px;
+}
+
+.Button {
+    border: ridge;
+    font-family: fantasy;
+    background-color: rgb(17, 8, 17);
+    text-decoration: none;
+    color: rgb(240, 235, 241);
+    font-size: 25px;
+    border-color: rgb(237, 10, 237);
+    margin: 8px;
+    border-radius: 8px;
+    transition: 1s;
+}
+
+.Button:hover {
+    background-color: purple;
+}

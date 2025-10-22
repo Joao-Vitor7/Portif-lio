@@ -1,0 +1,56 @@
+body{
+    background-color: rgb(14, 6, 6);
+    margin: 0%;
+}
+img{
+    border-style: ridge;
+    border-width: 3px;
+    border-radius: 40px;
+    border-color: aqua;
+}
+h1{
+    color: white;
+    text-align: center;
+    font-size: 50px;
+    font-family: fantasy;
+}
+h2{
+    color: purple;
+    font-size: 30px;
+    font-family: fantasy;
+}
+p{
+    color: white;
+    font-size: 20px;
+    font-family: cursive;
+}
+.cabeçalho2{
+    background-color:rgb(9, 9, 9);
+    border-radius: 100px;
+}
+.Button{
+    border: ridge;
+    font-family:fantasy;
+    background-color: rgb(17, 8, 17);
+    border-radius: 8px;
+    text-decoration: none;
+    color: rgb(240, 235, 241);
+    font-size: 25px;
+    border-color: rgb(237, 10, 237);
+    margin: 8px;
+    transition: 1s;
+}
+.Button:hover{
+    background-color: purple;
+}
+.pai{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.parte1{
+    width: 40%;
+}
+.parte2{
+    width: 40%;
+}

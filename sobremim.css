@@ -1,0 +1,46 @@
+body{
+    background-color: black;
+    margin: 0%;
+}
+h1{
+    color: white;
+    text-align: center;
+    font-size: 56px;
+    font-family: fantasy;
+}
+h2{
+    color: purple;
+    font-size: 30px;
+    font-family: fantasy;
+}
+p{
+    color: white;
+    font-size: 20px;
+    font-family: cursive;
+}
+.cabeçalho3{
+    background-color:rgb(9, 9, 9);
+    border-radius: 100px;
+}
+.Button{
+    border: ridge;
+    font-family:fantasy;
+    background-color: rgb(17, 8, 17);
+    border-radius: 8px;
+    text-decoration: none;
+    color: rgb(240, 235, 241);
+    font-size: 25px;
+    border-color: rgb(237, 10, 237);
+    margin: 8px;
+    transition: 1s;
+}
+.Button:hover{
+    background-color: purple;
+}
+.filhos{
+    display: flex;
+}
+.god{
+    justify-content: space-around;
+    text-align: center;
+}
